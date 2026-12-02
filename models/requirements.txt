@@ -1,0 +1,11 @@
+pandas
+numpy
+xgboost
+scikit-learn
+fastapi
+uvicorn
+psycopg2-binary
+kafka-python
+shap
+streamlit
+reportlab

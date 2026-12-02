@@ -1,0 +1,18 @@
+version: '3'
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+
+  postgres:
+    image: postgres
+    environment:
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+
+  kafka:
+    image: confluentinc/cp-kafka
+    ports:
+      - "9092:9092"
