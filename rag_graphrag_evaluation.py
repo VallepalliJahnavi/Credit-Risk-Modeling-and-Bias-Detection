@@ -9,11 +9,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 from pathlib import Path
-from dotenv import load_dotenv
-from openai import OpenAI
 from sentence_transformers import SentenceTransformer
 
-load_dotenv()
 
 BASE = Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()
 OUTPUT = BASE / "evaluation"
@@ -23,7 +20,6 @@ MODEL = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
 JUDGE_MODEL = os.getenv("JUDGE_MODEL", MODEL)
 TOP_K = 4
 
-client = OpenAI()
 
 knowledge_base = [
     {
