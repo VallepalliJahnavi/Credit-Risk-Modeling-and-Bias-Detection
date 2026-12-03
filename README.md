@@ -312,7 +312,6 @@ The four highest-ranked documents are subsequently provided to the LLM for respo
 
 This hybrid retrieval approach enables the system to identify relationships that may not be captured through vector similarity alone.
 
-![Credit Risk Knowledge Graph](evaluation/knowledge_graph.png)
 
 ### System Architecture
 
