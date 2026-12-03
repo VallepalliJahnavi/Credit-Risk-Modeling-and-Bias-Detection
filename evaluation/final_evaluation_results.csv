@@ -1,0 +1,4 @@
+Method,Semantic_Similarity,Correctness,Answer_Relevancy,Faithfulness,Hallucination,Retrieval_Precision,Retrieval_Recall,Retrieval_F1,Citation_Validity,Retrieval_Latency,Latency,Input_Tokens,Output_Tokens,Total_Tokens,Judge_Tokens
+LLM,0.6171,0.5533,0.7133,,0.0,,,,,,11.2198,52.6667,324.0,376.6667,566.5333
+RAG,0.7461,0.8333,0.9333,0.7867,0.0,0.4333,0.8222,0.5483,0.6,0.1467,5.8622,229.7333,140.8,370.5333,527.9333
+GraphRAG,0.7819,0.8467,0.9467,0.8067,0.0,0.5167,0.9611,0.6506,0.5333,0.0649,6.435,233.5333,157.6,391.1333,548.2

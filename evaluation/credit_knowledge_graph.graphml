@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="D1">
+      <data key="d0">document</data>
+      <data key="d1">Credit Risk</data>
+    </node>
+    <node id="entity:Credit Risk">
+      <data key="d0">entity</data>
+      <data key="d1">Credit Risk</data>
+    </node>
+    <node id="entity:Borrower">
+      <data key="d0">entity</data>
+      <data key="d1">Borrower</data>
+    </node>
+    <node id="entity:Machine Learning">
+      <data key="d0">entity</data>
+      <data key="d1">Machine Learning</data>
+    </node>
+    <node id="D2">
+      <data key="d0">document</data>
+      <data key="d1">XGBoost</data>
+    </node>
+    <node id="entity:XGBoost">
+      <data key="d0">entity</data>
+      <data key="d1">XGBoost</data>
+    </node>
+    <node id="D3">
+      <data key="d0">document</data>
+      <data key="d1">Risk Score</data>
+    </node>
+    <node id="entity:Risk Score">
+      <data key="d0">entity</data>
+      <data key="d1">Risk Score</data>
+    </node>
+    <node id="D4">
+      <data key="d0">document</data>
+      <data key="d1">Class Imbalance</data>
+    </node>
+    <node id="entity:Class Imbalance">
+      <data key="d0">entity</data>
+      <data key="d1">Class Imbalance</data>
+    </node>
+    <node id="D5">
+      <data key="d0">document</data>
+      <data key="d1">Threshold Optimization</data>
+    </node>
+    <node id="entity:Threshold">
+      <data key="d0">entity</data>
+      <data key="d1">Threshold</data>
+    </node>
+    <node id="entity:Profitability">
+      <data key="d0">entity</data>
+      <data key="d1">Profitability</data>
+    </node>
+    <node id="entity:Fairness">
+      <data key="d0">entity</data>
+      <data key="d1">Fairness</data>
+    </node>
+    <node id="D6">
+      <data key="d0">document</data>
+      <data key="d1">Profitability</data>
+    </node>
+    <node id="D7">
+      <data key="d0">document</data>
+      <data key="d1">Fairness</data>
+    </node>
+    <node id="entity:Demographics">
+      <data key="d0">entity</data>
+      <data key="d1">Demographics</data>
+    </node>
+    <node id="entity:Disparate Impact">
+      <data key="d0">entity</data>
+      <data key="d1">Disparate Impact</data>
+    </node>
+    <node id="D8">
+      <data key="d0">document</data>
+      <data key="d1">SHAP</data>
+    </node>
+    <node id="entity:SHAP">
+      <data key="d0">entity</data>
+      <data key="d1">SHAP</data>
+    </node>
+    <node id="entity:Explainability">
+      <data key="d0">entity</data>
+      <data key="d1">Explainability</data>
+    </node>
+    <node id="D9">
+      <data key="d0">document</data>
+      <data key="d1">Feature Engineering</data>
+    </node>
+    <node id="entity:Feature Engineering">
+      <data key="d0">entity</data>
+      <data key="d1">Feature Engineering</data>
+    </node>
+    <node id="entity:Imputation">
+      <data key="d0">entity</data>
+      <data key="d1">Imputation</data>
+    </node>
+    <node id="D10">
+      <data key="d0">document</data>
+      <data key="d1">Feature Store</data>
+    </node>
+    <node id="entity:Feature Store">
+      <data key="d0">entity</data>
+      <data key="d1">Feature Store</data>
+    </node>
+    <node id="entity:FastAPI">
+      <data key="d0">entity</data>
+      <data key="d1">FastAPI</data>
+    </node>
+    <node id="D11">
+      <data key="d0">document</data>
+      <data key="d1">FastAPI</data>
+    </node>
+    <node id="D12">
+      <data key="d0">document</data>
+      <data key="d1">Apache Kafka</data>
+    </node>
+    <node id="entity:Kafka">
+      <data key="d0">entity</data>
+      <data key="d1">Kafka</data>
+    </node>
+    <node id="entity:Event Streaming">
+      <data key="d0">entity</data>
+      <data key="d1">Event Streaming</data>
+    </node>
+    <node id="D13">
+      <data key="d0">document</data>
+      <data key="d1">Streamlit</data>
+    </node>
+    <node id="entity:Streamlit">
+      <data key="d0">entity</data>
+      <data key="d1">Streamlit</data>
+    </node>
+    <node id="D14">
+      <data key="d0">document</data>
+      <data key="d1">PostgreSQL</data>
+    </node>
+    <node id="entity:PostgreSQL">
+      <data key="d0">entity</data>
+      <data key="d1">PostgreSQL</data>
+    </node>
+    <node id="D15">
+      <data key="d0">document</data>
+      <data key="d1">Financial Inclusion</data>
+    </node>
+    <node id="entity:Financial Inclusion">
+      <data key="d0">entity</data>
+      <data key="d1">Financial Inclusion</data>
+    </node>
+    <node id="D16">
+      <data key="d0">document</data>
+      <data key="d1">Responsible AI</data>
+    </node>
+    <node id="entity:Responsible AI">
+      <data key="d0">entity</data>
+      <data key="d1">Responsible AI</data>
+    </node>
+    <node id="entity:Privacy">
+      <data key="d0">entity</data>
+      <data key="d1">Privacy</data>
+    </node>
+    <node id="D17">
+      <data key="d0">document</data>
+      <data key="d1">RAG</data>
+    </node>
+    <node id="entity:RAG">
+      <data key="d0">entity</data>
+      <data key="d1">RAG</data>
+    </node>
+    <node id="entity:LLM">
+      <data key="d0">entity</data>
+      <data key="d1">LLM</data>
+    </node>
+    <node id="entity:Retrieval">
+      <data key="d0">entity</data>
+      <data key="d1">Retrieval</data>
+    </node>
+    <node id="D18">
+      <data key="d0">document</data>
+      <data key="d1">GraphRAG</data>
+    </node>
+    <node id="entity:GraphRAG">
+      <data key="d0">entity</data>
+      <data key="d1">GraphRAG</data>
+    </node>
+    <node id="entity:Knowledge Graph">
+      <data key="d0">entity</data>
+      <data key="d1">Knowledge Graph</data>
+    </node>
+    <node id="D19">
+      <data key="d0">document</data>
+      <data key="d1">Model Evaluation</data>
+    </node>
+    <node id="entity:Model Evaluation">
+      <data key="d0">entity</data>
+      <data key="d1">Model Evaluation</data>
+    </node>
+    <node id="D20">
+      <data key="d0">document</data>
+      <data key="d1">Privacy</data>
+    </node>
+    <edge source="D1" target="entity:Credit Risk" />
+    <edge source="D1" target="entity:Borrower" />
+    <edge source="D1" target="entity:Machine Learning" />
+    <edge source="entity:Credit Risk" target="D2" />
+    <edge source="entity:Credit Risk" target="D3" />
+    <edge source="entity:Credit Risk" target="D6" />
+    <edge source="entity:Credit Risk" target="D9" />
+    <edge source="entity:Credit Risk" target="D15" />
+    <edge source="entity:Credit Risk" target="D19" />
+    <edge source="entity:Machine Learning" target="D2" />
+    <edge source="entity:Machine Learning" target="D4" />
+    <edge source="D2" target="entity:XGBoost" />
+    <edge source="entity:XGBoost" target="D3" />
+    <edge source="entity:XGBoost" target="D4" />
+    <edge source="entity:XGBoost" target="D8" />
+    <edge source="entity:XGBoost" target="D10" />
+    <edge source="entity:XGBoost" target="D11" />
+    <edge source="entity:XGBoost" target="D19" />
+    <edge source="D3" target="entity:Risk Score" />
+    <edge source="entity:Risk Score" target="D5" />
+    <edge source="entity:Risk Score" target="D8" />
+    <edge source="entity:Risk Score" target="D11" />
+    <edge source="D4" target="entity:Class Imbalance" />
+    <edge source="D5" target="entity:Threshold" />
+    <edge source="D5" target="entity:Profitability" />
+    <edge source="D5" target="entity:Fairness" />
+    <edge source="entity:Threshold" target="D6" />
+    <edge source="entity:Profitability" target="D6" />
+    <edge source="entity:Fairness" target="D7" />
+    <edge source="entity:Fairness" target="D13" />
+    <edge source="entity:Fairness" target="D15" />
+    <edge source="entity:Fairness" target="D16" />
+    <edge source="D7" target="entity:Demographics" />
+    <edge source="D7" target="entity:Disparate Impact" />
+    <edge source="D8" target="entity:SHAP" />
+    <edge source="D8" target="entity:Explainability" />
+    <edge source="entity:Explainability" target="D16" />
+    <edge source="entity:Explainability" target="D17" />
+    <edge source="D9" target="entity:Feature Engineering" />
+    <edge source="D9" target="entity:Imputation" />
+    <edge source="entity:Imputation" target="D10" />
+    <edge source="entity:Imputation" target="D15" />
+    <edge source="D10" target="entity:Feature Store" />
+    <edge source="D10" target="entity:FastAPI" />
+    <edge source="entity:Feature Store" target="D11" />
+    <edge source="entity:FastAPI" target="D11" />
+    <edge source="entity:FastAPI" target="D12" />
+    <edge source="D12" target="entity:Kafka" />
+    <edge source="D12" target="entity:Event Streaming" />
+    <edge source="entity:Kafka" target="D13" />
+    <edge source="entity:Kafka" target="D14" />
+    <edge source="entity:Event Streaming" target="D13" />
+    <edge source="entity:Event Streaming" target="D14" />
+    <edge source="D13" target="entity:Streamlit" />
+    <edge source="D14" target="entity:PostgreSQL" />
+    <edge source="D15" target="entity:Financial Inclusion" />
+    <edge source="D16" target="entity:Responsible AI" />
+    <edge source="D16" target="entity:Privacy" />
+    <edge source="entity:Responsible AI" target="D20" />
+    <edge source="entity:Privacy" target="D20" />
+    <edge source="D17" target="entity:RAG" />
+    <edge source="D17" target="entity:LLM" />
+    <edge source="D17" target="entity:Retrieval" />
+    <edge source="entity:RAG" target="D18" />
+    <edge source="entity:LLM" target="D18" />
+    <edge source="entity:LLM" target="D20" />
+    <edge source="entity:Retrieval" target="D18" />
+    <edge source="D18" target="entity:GraphRAG" />
+    <edge source="D18" target="entity:Knowledge Graph" />
+    <edge source="D19" target="entity:Model Evaluation" />
+  </graph>
+</graphml>

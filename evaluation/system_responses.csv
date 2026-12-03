@@ -1,0 +1,602 @@
+Method,Answer,Context,Retrieved_Documents,Retrieval_Latency,Latency,Input_Tokens,Output_Tokens,Total_Tokens,Question_ID,Question,Reference_Answer,Semantic_Similarity,Correctness,Answer_Relevancy,Faithfulness,Hallucination,Judge_Tokens,Retrieval_Precision,Retrieval_Recall,Retrieval_F1,Citation_Validity
+LLM,"Credit risk refers to the likelihood that a borrower will default on their debt obligations, such as loan repayments or interest payments. It is a key consideration for lenders, investors, and other financial institutions when evaluating the creditworthiness of potential borrowers or investors.
+
+The project models credit risk using various statistical and machine learning techniques, including:
+
+1. **Probability of Default (PD) models**: These models estimate the probability that a borrower will default on their debt obligations. PD models typically use historical data on borrower defaults, credit scores, and other relevant factors to estimate the probability of default.
+2. **Loss Given Default (LGD) models**: These models estimate the expected loss in the event of default, taking into account the value of the collateral or other assets that may be at risk.
+3. **Expected Loss (EL) models**: These models estimate the expected loss over a specific period, typically using a combination of PD and LGD models.
+4. **Credit Migration models**: These models estimate the probability that a borrower's credit rating will change over time, taking into account changes in their creditworthiness.
+
+The project uses these models to estimate credit risk for various types of credit, such as:
+
+1. **Personal loans**: The project models credit risk for individuals applying for personal loans, using factors such as credit score, income, and employment history.
+2. **Corporate loans**: The project models credit risk for businesses applying for corporate loans, using factors such as credit score, financial performance, and industry trends.
+3. **Mortgages**: The project models credit risk for individuals applying for mortgages, using factors such as credit score, income, and employment history.
+
+The project uses a range of data sources, including:
+
+1. **Public databases**: The project uses public databases, such as credit bureaus and financial regulatory agencies, to obtain credit data on borrowers.
+2. **Internal data**: The project uses internal data, such as loan applications and payment history, to estimate credit risk.
+3",,[],,20.225957167043816,53,400,453,Q1,What is credit risk and how does the project model it?,Credit risk is the possibility that borrowers fail to repay obligations. The project uses supervised machine learning and XGBoost for credit risk classification.,0.6444754600524902,0.8,0.9,,0.0,649,,,,
+RAG,"Credit risk refers to the possibility that a borrower fails to meet repayment obligations.
+
+The project models credit risk using supervised machine learning. It estimates applicant risk by analyzing financial information such as income, utilization, delinquency, employment duration, and credit inquiries. 
+
+Note: There is no information provided about the specific machine learning algorithm used or how the model handles missing values (as per D9).","[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.
+
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.
+
+[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.","[""D1"", ""D9"", ""D16"", ""D3""]",0.6495298750232905,3.361929250007961,231,79,310,Q1,What is credit risk and how does the project model it?,Credit risk is the possibility that borrowers fail to repay obligations. The project uses supervised machine learning and XGBoost for credit risk classification.,0.822259783744812,0.8,0.9,0.6,0.0,469,0.25,0.5,0.3333333333333333,0.0
+GraphRAG,"Credit risk refers to the possibility that a borrower fails to meet repayment obligations.
+
+The project models credit risk using supervised machine learning, specifically using an XGBoost algorithm for structured credit risk classification. The model estimates applicant risk based on financial information such as income, utilization, delinquency, employment duration, and credit inquiries. 
+
+Note: The project does not explicitly mention how missing values are handled, but it is mentioned that missing values require consistent treatment during training and inference (D9).","[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.
+
+[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.","[""D15"", ""D1"", ""D9"", ""D2""]",0.03197783400537446,3.435091375024058,224,98,322,Q1,What is credit risk and how does the project model it?,Credit risk is the possibility that borrowers fail to repay obligations. The project uses supervised machine learning and XGBoost for credit risk classification.,0.8697894215583801,0.8,0.9,0.8,0.0,481,0.5,1.0,0.6666666666666666,0.0
+RAG,"According to the provided knowledge, the four-class XGBoost risk score is calculated as follows:
+
+The risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+This is stated in [D3], which groups P1 and P2 as lower risk and P3 and P4 as higher risk.","[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.
+
+[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+[D8] SHAP provides feature attribution values explaining how individual features contribute to a model output. For multiclass XGBoost, the explained class or combined risk output must be identified.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.","[""D2"", ""D3"", ""D8"", ""D1""]",0.08522391604492441,2.5386471250094473,235,68,303,Q2,How is the four-class XGBoost risk score calculated?,P1 and P2 are grouped as lower risk and P3 and P4 as higher risk. The risk score is 100 multiplied by the sum of P3 and P4 predicted probabilities.,0.6618329286575317,0.8,1.0,0.8,0.0,472,0.5,1.0,0.6666666666666666,1.0
+GraphRAG,"The four-class XGBoost risk score is calculated by multiplying the risk score by 100. The risk score is the sum of predicted probabilities for classes P3 and P4, which are classified as higher risk. 
+
+According to the project's risk mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.","[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.
+
+[D8] SHAP provides feature attribution values explaining how individual features contribute to a model output. For multiclass XGBoost, the explained class or combined risk output must be identified.
+
+[D4] Class imbalance occurs when some risk categories have fewer observations than others. Balanced class weights can increase the importance of minority classes during model training.","[""D3"", ""D2"", ""D8"", ""D4""]",0.0448373340186663,2.847790542000439,237,73,310,Q2,How is the four-class XGBoost risk score calculated?,P1 and P2 are grouped as lower risk and P3 and P4 as higher risk. The risk score is 100 multiplied by the sum of P3 and P4 predicted probabilities.,0.6634849309921265,0.8,0.9,0.8,0.0,481,0.5,1.0,0.6666666666666666,0.0
+LLM,"The four-class XGBoost risk score is calculated using the XGBoost algorithm, which is an ensemble learning method. In the context of credit risk assessment, the four-class XGBoost risk score is typically used to predict the likelihood of a borrower defaulting on their loan.
+
+The four-class XGBoost risk score is calculated by training an XGBoost model on a dataset of credit information, such as credit scores, income, employment history, and other relevant factors. The model is trained to predict one of four classes:
+
+1. Default (Class 0)
+2. Substandard (Class 1)
+3. Pass (Class 2)
+4. Good (Class 3)
+
+The XGBoost algorithm uses a combination of decision trees to predict the probability of each class. The model is trained to minimize a loss function, such as the log loss function, which measures the difference between the predicted probabilities and the actual class labels.
+
+Once the model is trained, the predicted probabilities for each class are calculated. The four-class XGBoost risk score is then calculated by assigning a score to each class based on the predicted probabilities. The scores are typically normalized to a common scale, such as a range from 0 to 1, where:
+
+* Class 0 (Default): Score = 0
+* Class 1 (Substandard): Score = 0.1 to 0.3
+* Class 2 (Pass): Score = 0.4 to 0.6
+* Class 3 (Good): Score = 0.7 to 1.0
+
+The resulting four-class XGBoost risk score provides a standardized measure of credit risk that can be used to evaluate the likelihood of borrower default.",,[],,8.966968292021193,53,350,403,Q2,How is the four-class XGBoost risk score calculated?,P1 and P2 are grouped as lower risk and P3 and P4 as higher risk. The risk score is 100 multiplied by the sum of P3 and P4 predicted probabilities.,0.48330408334732056,0.8,0.9,,0.0,606,,,,
+GraphRAG,"The project addresses class imbalance by using balanced class weights during model training. This approach increases the importance of minority classes, which in this case are P1 and P2, during the classification process.
+
+[Reference to D4: Class imbalance occurs when some risk categories have fewer observations than others. Balanced class weights can increase the importance of minority classes during model training.]
+
+Note: There is no specific information provided about the actual implementation of balanced class weights in the project, such as the specific weights used or the algorithm used to calculate them.","[D4] Class imbalance occurs when some risk categories have fewer observations than others. Balanced class weights can increase the importance of minority classes during model training.
+
+[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.
+
+[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.","[""D4"", ""D2"", ""D3"", ""D1""]",0.47362241602968425,3.8599687500391155,224,107,331,Q3,How does the project address class imbalance?,Balanced class weights increase the importance of minority risk classes during training.,0.7400975823402405,0.8,0.9,0.5,0.0,476,0.25,1.0,0.4,0.0
+LLM,"I don't have specific information about a project you're referring to. However, I can provide general information about addressing class imbalance in machine learning projects.
+
+Class imbalance is a common problem in machine learning where one class has a significantly larger number of instances than others. This can lead to biased models that perform poorly on the minority class.
+
+To address class imbalance, several techniques can be employed:
+
+1. **Oversampling the minority class**: This involves creating additional copies of the minority class to balance the dataset.
+2. **Undersampling the majority class**: This involves reducing the size of the majority class to balance the dataset.
+3. **Synthetic minority over-sampling technique (SMOTE)**: This involves generating new instances of the minority class by interpolating between existing instances.
+4. **Random undersampling**: This involves randomly removing instances from the majority class to balance the dataset.
+5. **Adaptive sampling**: This involves adjusting the sample size of each class based on the class distribution.
+6. **Cost-sensitive learning**: This involves assigning different costs to misclassifications for each class, with the cost being higher for the minority class.
+7. **Class weight adjustment**: This involves adjusting the weights of each class in the loss function to give more importance to the minority class.
+
+These techniques can be used individually or in combination to address class imbalance. The choice of technique depends on the specific problem and dataset.
+
+If you could provide more context about the project you're referring to, I may be able to provide more specific information about how it addresses class imbalance.",,[],,7.979663500038441,49,314,363,Q3,How does the project address class imbalance?,Balanced class weights increase the importance of minority risk classes during training.,0.5236379504203796,0.0,0.0,,0.0,536,,,,
+RAG,"The project addresses class imbalance by using balanced class weights during model training. This approach increases the importance of minority classes, which can lead to more accurate predictions for these classes.
+
+Supporting document ID: [D4]
+
+Note: There is no mention of specific techniques such as oversampling the minority class, undersampling the majority class, or generating synthetic samples to balance the classes.","[D4] Class imbalance occurs when some risk categories have fewer observations than others. Balanced class weights can increase the importance of minority classes during model training.
+
+[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.","[""D4"", ""D3"", ""D1"", ""D9""]",0.011908375017810613,2.456848500005435,223,76,299,Q3,How does the project address class imbalance?,Balanced class weights increase the importance of minority risk classes during training.,0.6337730884552002,0.8,0.9,0.8,0.0,444,0.25,1.0,0.4,1.0
+LLM,"When selecting a lending threshold, several factors are typically considered. Here are some of the key ones:
+
+1. **Default Risk**: The likelihood of borrowers defaulting on their loans. A higher threshold may reduce the risk of default, but also reduces the potential for new lending.
+2. **Credit Quality**: The creditworthiness of borrowers, including their credit score, income, and debt-to-income ratio. A higher threshold may require better credit quality to minimize risk.
+3. **Lending Volume**: The total amount of lending that can be accommodated within a given timeframe. A higher threshold may require more lending volume to achieve the desired returns.
+4. **Risk Tolerance**: The lender's willingness to take on risk. A higher threshold may be acceptable if the lender is willing to accept more risk, but may not be suitable for lenders with a lower risk tolerance.
+5. **Regulatory Requirements**: Compliance with regulatory requirements, such as capital adequacy ratios and loan-to-value ratios. Lending thresholds must be set to ensure compliance with these requirements.
+6. **Market Conditions**: Interest rates, inflation, and economic conditions. Lending thresholds may need to be adjusted in response to changes in market conditions.
+7. **Liquidity**: The ability to meet loan repayments and maintain liquidity. A higher threshold may require more liquidity to accommodate potential loan losses.
+8. **Scalability**: The ability to scale lending activities without compromising risk management. A higher threshold may require more robust risk management systems to support increased lending volumes.
+9. **Industry Benchmarks**: Comparison with industry benchmarks and peer lenders. Lending thresholds may be set in line with industry benchmarks to ensure competitiveness.
+10. **Business Objectives**: The lender's overall business objectives, such as revenue growth, market share, and profitability. Lending thresholds may be set to support these objectives.
+
+By considering these factors, lenders can set lending thresholds that balance risk and reward, and support their business objectives while maintaining a sustainable and profitable",,[],,10.182330666983034,51,400,451,Q4,What factors are considered when selecting a lending threshold?,"Threshold selection considers approval rates, estimated risk, fairness and simulated profitability.",0.5532814264297485,0.9,1.0,,0.0,632,,,,
+RAG,"When selecting a lending threshold, the following factors are considered, as per the project knowledge:
+
+1. Approval rates: The project presentation identifies 0.50 as a candidate operating threshold, suggesting that approval rates are a key consideration.
+2. Estimated risk: The project uses supervised machine learning to estimate applicant risk, indicating that risk assessment is a crucial factor in selecting a lending threshold.
+3. Fairness: Fairness monitoring is an important aspect of the project, and disparate impact is considered when evaluating lending outcomes across demographic groups. This suggests that fairness is a consideration when selecting a lending threshold.
+4. Simulated profitability: The project presentation also considers simulated profitability when evaluating candidate lending thresholds.
+
+It is not explicitly stated in the provided knowledge what other factors are considered when selecting a lending threshold. However, it is mentioned that thin credit files do not automatically indicate high credit risk, which may suggest that credit history is also a consideration.","[D5] Threshold optimization compares approval rates, estimated risk, fairness and simulated profitability across candidate lending thresholds. The project presentation identifies 0.50 as a candidate operating threshold.
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.
+
+[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.","[""D5"", ""D7"", ""D1"", ""D15""]",0.3859096249798313,5.772877749986947,222,186,408,Q4,What factors are considered when selecting a lending threshold?,"Threshold selection considers approval rates, estimated risk, fairness and simulated profitability.",0.6009327173233032,0.9,1.0,0.8,0.0,552,0.5,0.6666666666666666,0.5714285714285715,0.0
+GraphRAG,"When selecting a lending threshold, the following factors are considered, as per the project documentation:
+
+1. Approval rates: The project presentation identifies 0.50 as a candidate operating threshold, suggesting that approval rates are a key consideration.
+2. Estimated risk: The project does not provide specific details on how estimated risk is evaluated, but it is likely that creditworthiness and other factors are taken into account.
+3. Fairness: Fairness monitoring is mentioned in the project, which implies that the impact of the lending threshold on different demographic groups, including disparate impact, is considered.
+4. Simulated profitability: The project describes a simulated profit model, which suggests that the potential financial returns of the lending threshold are evaluated.
+
+It is unclear whether other factors, such as financial inclusion concerns or access to financial services, are explicitly considered when selecting a lending threshold. However, the project documentation does mention the importance of credit risk systems examining missing credit histories or incomplete applicant information, which may be related to fairness and estimated risk.
+
+Supporting document IDs:
+
+* D5: Threshold optimization compares approval rates, estimated risk, fairness and simulated profitability across candidate lending thresholds.
+* D6: The project describes a simulated profit model with a gain of 2000 Indian rupees for a good loan and a loss of 10000 Indian rupees for a default.
+* D7: Fairness monitoring examines differences in lending outcomes across demographic groups.
+* D15: Financial inclusion concerns access to financial services.","[D5] Threshold optimization compares approval rates, estimated risk, fairness and simulated profitability across candidate lending thresholds. The project presentation identifies 0.50 as a candidate operating threshold.
+
+[D6] The project describes a simulated profit model with a gain of 2000 Indian rupees for a good loan and a loss of 10000 Indian rupees for a default. These assumptions do not represent observed realized bank profits.
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.
+
+[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.","[""D5"", ""D6"", ""D7"", ""D15""]",0.012602209055330604,8.67961141699925,242,298,540,Q4,What factors are considered when selecting a lending threshold?,"Threshold selection considers approval rates, estimated risk, fairness and simulated profitability.",0.6433311700820923,0.9,1.0,0.8,0.0,684,0.75,1.0,0.8571428571428571,0.0
+RAG,"According to the provided project knowledge, the simulated lending profit model uses the following assumptions:
+
+* A gain of 2000 Indian rupees for a good loan
+* A loss of 10000 Indian rupees for a default
+
+These assumptions do not represent observed realized bank profits, as stated in [D6].","[D6] The project describes a simulated profit model with a gain of 2000 Indian rupees for a good loan and a loss of 10000 Indian rupees for a default. These assumptions do not represent observed realized bank profits.
+
+[D5] Threshold optimization compares approval rates, estimated risk, fairness and simulated profitability across candidate lending thresholds. The project presentation identifies 0.50 as a candidate operating threshold.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.","[""D6"", ""D5"", ""D1"", ""D7""]",0.4930070409900509,2.8110307079623453,233,64,297,Q5,What assumptions are used in the simulated lending profit model?,"The simulation assumes a gain of 2000 rupees for a good loan and a loss of 10000 rupees for a default. These are simulated assumptions, not observed bank profits.",0.8700594305992126,1.0,1.0,1.0,0.0,461,0.25,1.0,0.4,1.0
+GraphRAG,"According to the provided project knowledge, the simulated lending profit model uses the following assumptions:
+
+* A gain of 2000 Indian rupees for a good loan
+* A loss of 10000 Indian rupees for a default
+
+These assumptions do not represent observed realized bank profits, as stated in [D6].","[D6] The project describes a simulated profit model with a gain of 2000 Indian rupees for a good loan and a loss of 10000 Indian rupees for a default. These assumptions do not represent observed realized bank profits.
+
+[D5] Threshold optimization compares approval rates, estimated risk, fairness and simulated profitability across candidate lending thresholds. The project presentation identifies 0.50 as a candidate operating threshold.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.","[""D6"", ""D5"", ""D1"", ""D9""]",0.013357667019590735,2.007045082980767,231,64,295,Q5,What assumptions are used in the simulated lending profit model?,"The simulation assumes a gain of 2000 rupees for a good loan and a loss of 10000 rupees for a default. These are simulated assumptions, not observed bank profits.",0.8700594305992126,1.0,1.0,1.0,0.0,459,0.25,1.0,0.4,1.0
+LLM,"I don't have specific information on a simulated lending profit model. However, I can provide general assumptions that are commonly used in credit risk models, such as:
+
+1. **Default probability**: The probability that a borrower defaults on their loan.
+2. **Loss given default (LGD)**: The proportion of the loan amount that is lost in the event of default.
+3. **Recovery rate**: The percentage of the loan amount that can be recovered in the event of default.
+4. **Interest rate**: The interest rate charged on the loan.
+5. **Loan term**: The length of time the loan is outstanding.
+6. **Credit score**: The credit score of the borrower, which is used to estimate their credit risk.
+7. **Collateral value**: The value of any collateral provided by the borrower.
+8. **Inflation rate**: The rate at which inflation is expected to occur.
+9. **Interest rate volatility**: The volatility of the interest rate.
+10. **Default timing**: The timing of default, which can be modeled using a distribution such as the exponential distribution.
+
+These assumptions can vary depending on the specific model and the lender's risk appetite.",,[],,6.348253624979407,52,237,289,Q5,What assumptions are used in the simulated lending profit model?,"The simulation assumes a gain of 2000 rupees for a good loan and a loss of 10000 rupees for a default. These are simulated assumptions, not observed bank profits.",0.6446253061294556,0.0,1.0,,0.0,488,,,,
+GraphRAG,"Disparate impact measures the difference in favorable outcome rates between demographic groups. According to [D7], a ratio close to one does not establish the absence of discrimination, implying that a ratio near one does not necessarily prove fairness.","[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.
+
+[D5] Threshold optimization compares approval rates, estimated risk, fairness and simulated profitability across candidate lending thresholds. The project presentation identifies 0.50 as a candidate operating threshold.
+
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.
+
+[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.","[""D7"", ""D5"", ""D16"", ""D15""]",0.27591945801395923,2.216161083022598,232,46,278,Q6,What does disparate impact measure and does a ratio near one prove fairness?,Disparate impact compares favorable outcome rates between demographic groups. A ratio near one does not prove the absence of discrimination.,0.9236547350883484,0.8,0.9,0.9,0.0,433,0.5,1.0,0.6666666666666666,1.0
+LLM,"Disparate impact is a measure of unfairness in lending practices, particularly in the context of credit scoring models. It measures the difference in the impact of a credit scoring model on different demographic groups, such as racial or socioeconomic groups.
+
+Disparate impact is typically calculated as the ratio of the difference in the proportion of adverse credit actions (e.g., denials or higher interest rates) taken against a protected class (e.g., racial or ethnic minority groups) compared to the proportion of adverse credit actions taken against the general population.
+
+In other words, disparate impact measures how much a credit scoring model is disproportionately affecting certain groups, often in a way that is not intended by the model's creators. For example, if a credit scoring model is found to have a disparate impact of 0.2, it means that for every 100 individuals in the general population, 20 individuals from a protected class are being denied credit or subjected to higher interest rates.
+
+A ratio near one does not necessarily prove fairness. In fact, a ratio near one may indicate that the credit scoring model is not having a disproportionate impact on any particular group, but it does not necessarily mean that the model is fair or unbiased.
+
+To determine fairness, it's often necessary to examine the model's underlying mechanics and consider other factors, such as:
+
+1. Intentional discrimination: Is the model being used to intentionally discriminate against certain groups?
+2. Unintended bias: Are there biases in the data or model that are leading to disparate impacts?
+3. Alternative models: Are there alternative models that perform equally well but without the disparate impact?
+
+A ratio near one may be a necessary but not sufficient condition for fairness. It's essential to conduct a more comprehensive analysis to determine whether the credit scoring model is fair and unbiased.",,[],,9.872081790992524,55,359,414,Q6,What does disparate impact measure and does a ratio near one prove fairness?,Disparate impact compares favorable outcome rates between demographic groups. A ratio near one does not prove the absence of discrimination.,0.6630353927612305,0.9,1.0,,0.0,600,,,,
+RAG,"Disparate impact measures the difference in favorable outcome rates between demographic groups. Specifically, it compares the ratio of favorable outcomes in the majority group to the minority group. 
+
+A ratio close to one does not necessarily prove fairness, as it does not establish the absence of discrimination. According to [D7], a ratio close to one is insufficient to prove that there is no disparate impact.","[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.
+
+[D4] Class imbalance occurs when some risk categories have fewer observations than others. Balanced class weights can increase the importance of minority classes during model training.
+
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.
+
+[D19] The capstone presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These reported results have not been independently reproduced in the RAG evaluation module.","[""D7"", ""D4"", ""D16"", ""D19""]",0.010747875028755516,2.75566833402263,234,77,311,Q6,What does disparate impact measure and does a ratio near one prove fairness?,Disparate impact compares favorable outcome rates between demographic groups. A ratio near one does not prove the absence of discrimination.,0.858074426651001,0.8,0.9,0.8,0.0,466,0.5,1.0,0.6666666666666666,1.0
+LLM,"SHAP (SHapley Additive exPlanations) is a technique used to explain the output of machine learning models, including credit risk predictions. XGBoost is a popular ensemble learning algorithm used for credit risk predictions.
+
+SHAP values provide an explanation for the contribution of each feature to the predicted outcome. In the context of XGBoost credit risk predictions, SHAP values can help explain how each feature contributes to the predicted credit risk score.
+
+Here's how SHAP can explain XGBoost credit risk predictions:
+
+1. **Feature importance**: SHAP values can help identify the most important features contributing to the predicted credit risk score. These features may include variables such as credit score, income, debt-to-income ratio, employment history, and so on.
+2. **Partial dependence plots**: SHAP values can be used to create partial dependence plots, which show the relationship between a specific feature and the predicted credit risk score. These plots can help identify non-linear relationships between features and credit risk.
+3. **Feature attribution**: SHAP values can provide an attribution score for each feature, indicating its contribution to the predicted credit risk score. This can help identify which features are most influential in determining credit risk.
+4. **Model interpretability**: SHAP values can help improve the interpretability of XGBoost credit risk predictions by providing a clear understanding of how each feature contributes to the predicted outcome.
+
+By using SHAP to explain XGBoost credit risk predictions, credit risk analysts can gain a deeper understanding of how the model is making predictions and identify areas for improvement, such as:
+
+* Identifying features that are most influential in determining credit risk
+* Understanding non-linear relationships between features and credit risk
+* Improving model interpretability and transparency
+* Developing more accurate and reliable credit risk models
+
+Overall, SHAP can provide valuable insights into the XGBoost credit risk predictions, helping credit risk analysts to better understand the model's behavior and make more informed decisions.",,[],,12.193899166944902,53,395,448,Q7,How does SHAP explain XGBoost credit risk predictions?,SHAP provides feature attributions explaining contributions to model outputs. The explained class or combined risk output must be identified for multiclass XGBoost.,0.788846492767334,0.8,1.0,,0.0,639,,,,
+RAG,"SHAP (SHapley Additive exPlanations) is a feature attribution method that explains how individual features contribute to a model output. For XGBoost credit risk classification, SHAP can be used to explain how individual features contribute to the predicted class or combined risk output.
+
+To apply SHAP to XGBoost credit risk predictions, the explained class or combined risk output must be identified. This means that the SHAP values need to be calculated for the predicted class (P1, P2, P3, or P4) or the combined risk output.
+
+The SHAP values can provide insights into which features are most important for the model to make a particular prediction. However, without access to the specific SHAP values or the XGBoost model, it is difficult to provide a detailed explanation of how SHAP explains XGBoost credit risk predictions.
+
+Supporting document ID [D8] provides general information on SHAP, while [D2] provides information on XGBoost as a gradient boosting algorithm used for structured credit risk classification. [D1] defines credit risk and [D16] highlights the importance of responsible credit risk modeling, which includes explainability.
+
+Please note that without specific information on the SHAP values or the XGBoost model, it is uncertain how SHAP explains XGBoost credit risk predictions.","[D8] SHAP provides feature attribution values explaining how individual features contribute to a model output. For multiclass XGBoost, the explained class or combined risk output must be identified.
+
+[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.
+
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.","[""D8"", ""D2"", ""D1"", ""D16""]",0.4547258330276236,12.008014125050977,221,270,491,Q7,How does SHAP explain XGBoost credit risk predictions?,SHAP provides feature attributions explaining contributions to model outputs. The explained class or combined risk output must be identified for multiclass XGBoost.,0.8339185118675232,0.8,0.9,0.8,0.0,652,0.25,0.5,0.3333333333333333,1.0
+GraphRAG,"Based on the provided knowledge, SHAP (SHapley Additive exPlanations) can explain XGBoost credit risk predictions by providing feature attribution values that explain how individual features contribute to the model output.
+
+However, to fully understand how SHAP explains XGBoost credit risk predictions, we need to identify the explained class or combined risk output. According to [D8], for multiclass XGBoost, SHAP provides feature attribution values, but the explained class or combined risk output must be identified.
+
+Additionally, the project uses a specific risk score calculation, where the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4, grouped as higher risk (P3 and P4). This suggests that the explained output is likely the risk score, which is a combination of predicted probabilities for P3 and P4.
+
+Therefore, SHAP can explain XGBoost credit risk predictions by providing feature attribution values that contribute to the calculated risk score, which is a combination of predicted probabilities for P3 and P4.
+
+Note: Without further information, we cannot determine the exact feature attribution values or the contribution of individual features to the risk score.","[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.
+
+[D8] SHAP provides feature attribution values explaining how individual features contribute to a model output. For multiclass XGBoost, the explained class or combined risk output must be identified.
+
+[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.","[""D2"", ""D8"", ""D3"", ""D1""]",0.024706374970264733,10.44808904104866,235,236,471,Q7,How does SHAP explain XGBoost credit risk predictions?,SHAP provides feature attributions explaining contributions to model outputs. The explained class or combined risk output must be identified for multiclass XGBoost.,0.8503749370574951,0.8,0.9,0.8,0.0,632,0.5,1.0,0.6666666666666666,1.0
+RAG,"According to the provided project knowledge, the feature store aligns incoming applicant features with the saved model schema, and missing values may be filled using explicit defaults and saved feature means (D10). This suggests that the feature store has a mechanism to handle incomplete applicant information by filling in missing values with defaults and feature means.
+
+However, it is not explicitly stated how the feature store ensures that training and inference transformations remain consistent when dealing with incomplete information. It is also not clear whether the feature store takes into account the potential impact of missing information on access to financial services (D15).
+
+Therefore, while the feature store appears to have a mechanism for handling incomplete applicant information, there is some uncertainty regarding the consistency of training and inference transformations and the potential impact on financial inclusion.","[D10] The feature store aligns incoming applicant features with the saved model schema. Missing values may be filled using explicit defaults and saved feature means. Training and inference transformations must remain consistent.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.
+
+[D20] The generative AI extension should use project documentation and non-identifying information. Individual applicant records and private financial information should not be transmitted to an external language model without appropriate authorization and safeguards.
+
+[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.","[""D10"", ""D9"", ""D20"", ""D15""]",0.017876332974992692,6.9093379999976605,236,153,389,Q8,How does the feature store handle incomplete applicant information?,The feature store aligns inputs with the saved model schema and fills missing values using defaults and saved means while requiring consistent training and inference transformations.,0.7091405391693115,0.8,0.9,0.6,0.0,549,0.5,1.0,0.6666666666666666,0.0
+GraphRAG,"According to the provided project knowledge, the feature store aligns incoming applicant features with the saved model schema, and missing values may be filled using explicit defaults and saved feature means (D10). This suggests that the feature store has a mechanism to handle incomplete applicant information by filling in missing values with default values or using saved feature means.
+
+However, it is not explicitly stated how the feature store handles thin credit files, which are mentioned in D15 as not automatically indicating high credit risk. Therefore, I must state that the information is insufficient to determine the exact handling of thin credit files by the feature store.
+
+In summary, the feature store likely fills in missing values using explicit defaults and saved feature means, but the handling of thin credit files is uncertain due to insufficient information.","[D10] The feature store aligns incoming applicant features with the saved model schema. Missing values may be filled using explicit defaults and saved feature means. Training and inference transformations must remain consistent.
+
+[D11] FastAPI exposes the credit risk prediction service through an API endpoint. It receives applicant features, invokes preprocessing and model prediction, and returns risk scores and decision information.
+
+[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.","[""D10"", ""D11"", ""D15"", ""D9""]",0.01090529200155288,6.479730790946633,230,154,384,Q8,How does the feature store handle incomplete applicant information?,The feature store aligns inputs with the saved model schema and fills missing values using defaults and saved means while requiring consistent training and inference transformations.,0.5706003904342651,0.8,0.9,0.7,0.0,544,0.5,1.0,0.6666666666666666,0.0
+LLM,"Based on industry practices and research, a feature store typically employs various strategies to handle incomplete applicant information. Here are some common approaches:
+
+1. **Data Imputation**: The feature store uses statistical models or machine learning algorithms to impute missing values in the applicant data. This involves replacing missing values with predicted values based on the available data.
+2. **Data Augmentation**: The feature store generates additional features that can help fill in the gaps in the applicant data. For example, if the applicant's address is missing, the feature store might generate a new feature that combines the applicant's address with nearby geographic features.
+3. **Data Interpolation**: The feature store uses interpolation techniques to estimate missing values. This involves creating a mathematical model that estimates the missing values based on the surrounding data points.
+4. **Feature Engineering**: The feature store creates new features that can help capture the missing information. For example, if the applicant's credit score is missing, the feature store might create a new feature that combines the applicant's credit score with other relevant factors.
+5. **Data Validation**: The feature store performs data validation to identify and flag incomplete applicant information. This helps ensure that the data is accurate and complete before it is used for modeling or scoring.
+6. **Data Quality Checks**: The feature store performs regular data quality checks to identify and address incomplete applicant information. This involves reviewing the data for errors, inconsistencies, and missing values.
+7. **Collaboration with Data Sources**: The feature store collaborates with data sources to obtain additional information about the applicant. This might involve contacting the applicant directly or working with other data providers to obtain missing information.
+
+By employing these strategies, the feature store can effectively handle incomplete applicant information and ensure that the data is accurate and complete for modeling and scoring purposes.",,[],,13.657270583964419,51,360,411,Q8,How does the feature store handle incomplete applicant information?,The feature store aligns inputs with the saved model schema and fills missing values using defaults and saved means while requiring consistent training and inference transformations.,0.542794942855835,0.8,1.0,,0.0,601,,,,
+GraphRAG,"FastAPI and XGBoost work together as follows:
+
+1. FastAPI exposes the credit risk prediction service through an API endpoint, receiving applicant features as input.
+2. The incoming applicant features are aligned with the saved model schema using the feature store, ensuring consistency in transformations between training and inference phases. [D10]
+3. The preprocessed applicant features are then used to invoke XGBoost model prediction.
+4. XGBoost, being a gradient boosting algorithm, classifies the applicant features into one of the four target classes (P1, P2, P3, and P4) based on the structured credit risk classification. [D2]
+5. To provide feature attribution values explaining how individual features contribute to the model output, SHAP (SHapley Additive exPlanations) is used. However, it is noted that for multiclass XGBoost, the explained class or combined risk output must be identified. [D8]
+
+There is no direct information on how FastAPI and XGBoost interact with each other in terms of the actual prediction process. However, it can be inferred that FastAPI provides the input data to XGBoost, and XGBoost produces the output risk scores and decision information, which are then returned by FastAPI.","[D11] FastAPI exposes the credit risk prediction service through an API endpoint. It receives applicant features, invokes preprocessing and model prediction, and returns risk scores and decision information.
+
+[D8] SHAP provides feature attribution values explaining how individual features contribute to a model output. For multiclass XGBoost, the explained class or combined risk output must be identified.
+
+[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.
+
+[D10] The feature store aligns incoming applicant features with the saved model schema. Missing values may be filled using explicit defaults and saved feature means. Training and inference transformations must remain consistent.","[""D11"", ""D8"", ""D2"", ""D10""]",0.013318374985828996,10.277739792014472,231,257,488,Q9,How do FastAPI and XGBoost work together?,"FastAPI receives applicant features, invokes preprocessing and XGBoost prediction, and returns risk scores and decision information.",0.8142399787902832,0.8,0.9,0.8,0.0,642,0.75,1.0,0.8571428571428571,1.0
+LLM,"FastAPI and XGBoost are two popular open-source libraries used for building web applications and machine learning models, respectively.
+
+**FastAPI**
+
+FastAPI is a modern, fast (high-performance), web framework for building APIs with Python 3.7+ based on standard Python type hints. It allows developers to build robust, scalable, and secure APIs quickly. FastAPI provides features such as:
+
+* Automatic API documentation
+* Support for asynchronous requests
+* Built-in support for JSON, XML, and other data formats
+* Integrated support for databases and caching
+
+**XGBoost**
+
+XGBoost is an optimized gradient boosting library developed by the Microsoft Research team. It provides an efficient and scalable way to train gradient boosting models. XGBoost features include:
+
+* Support for various boosting algorithms (e.g., gradient boosting, decision trees, and more)
+* Optimized algorithms for performance and memory usage
+* Support for various data formats and algorithms for handling missing values
+* Integrated support for model evaluation and tuning
+
+**How FastAPI and XGBoost work together**
+
+When using FastAPI and XGBoost together, the workflow typically involves the following steps:
+
+1. **Data preparation**: Collect and preprocess the data for your machine learning model. This may involve loading data from a database, reading from a file, or generating synthetic data.
+2. **Model training**: Use XGBoost to train a machine learning model on the prepared data. This involves creating an XGBoost model instance, specifying the parameters, and training the model on the data.
+3. **Model deployment**: Once the model is trained, use FastAPI to deploy the model as an API endpoint. This involves creating a FastAPI application, defining an endpoint for the model, and integrating the trained XGBoost model into the endpoint.
+4. **API endpoint**: When a request is made to the API endpoint, the FastAPI framework will handle the request and pass the relevant data to the trained XGBoost model. The",,[],,14.733817916945554,52,400,452,Q9,How do FastAPI and XGBoost work together?,"FastAPI receives applicant features, invokes preprocessing and XGBoost prediction, and returns risk scores and decision information.",0.637995719909668,0.8,0.9,,0.0,640,,,,
+RAG,"FastAPI and XGBoost work together as follows:
+
+FastAPI exposes the credit risk prediction service through an API endpoint (D11). This endpoint receives applicant features, invokes preprocessing, and then invokes the XGBoost model for prediction. The XGBoost model is a gradient boosting algorithm used for structured credit risk classification (D2).
+
+The XGBoost model outputs a risk score and decision information, which are then returned to the client through the FastAPI API endpoint (D11).
+
+To understand how the XGBoost model's output is interpreted, SHAP (D8) can be used to provide feature attribution values, explaining how individual features contribute to the model's output. However, for multiclass XGBoost, the explained class or combined risk output must be identified.
+
+There is no direct information on how FastAPI and XGBoost communicate or integrate their functionality. However, it can be inferred that FastAPI provides a interface for the XGBoost model to receive input data, process it, and return the output.
+
+Uncertainty is not present in this explanation, as the provided information clearly describes the interaction between FastAPI and XGBoost.","[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.
+
+[D11] FastAPI exposes the credit risk prediction service through an API endpoint. It receives applicant features, invokes preprocessing and model prediction, and returns risk scores and decision information.
+
+[D8] SHAP provides feature attribution values explaining how individual features contribute to a model output. For multiclass XGBoost, the explained class or combined risk output must be identified.
+
+[D13] Streamlit provides an interactive dashboard with Overview, Decision Engine, Fairness and Live tabs. The Live tab consumes Kafka events for near-real-time decision monitoring.","[""D2"", ""D11"", ""D8"", ""D13""]",0.013025249994825572,9.4224384999834,227,232,459,Q9,How do FastAPI and XGBoost work together?,"FastAPI receives applicant features, invokes preprocessing and XGBoost prediction, and returns risk scores and decision information.",0.7374148368835449,0.8,0.9,0.8,0.0,613,0.5,0.6666666666666666,0.5714285714285715,0.0
+LLM,"I don't have specific information on the exact process of how credit decisions are streamed to a live dashboard. However, I can provide a general overview of how credit decisions are typically made and disseminated.
+
+In the credit risk management process, credit decisions are usually made by a combination of human analysts and automated systems. Here's a general outline of the steps involved:
+
+1. **Credit scoring**: A credit score is calculated using a mathematical model that assesses an individual's or business's creditworthiness based on their credit history, income, debt, and other factors.
+2. **Credit decisioning**: The credit score is then used to make a credit decision, which can be either approval or denial, with or without conditions.
+3. **Rule-based systems**: Many credit decisions are made using rule-based systems, which are programmed to apply specific criteria to determine whether a credit application should be approved or denied.
+4. **Real-time decisioning**: With the advent of cloud computing and big data analytics, many credit institutions are now using real-time decisioning systems, which can process large amounts of data quickly and make decisions in real-time.
+5. **Dashboard updates**: Once a credit decision is made, it is typically updated on a live dashboard, which provides real-time visibility into the credit decision-making process.
+
+In terms of how the credit decision is streamed to the live dashboard, it's likely that the decision is transmitted through a secure and reliable data channel, such as a web service API or a messaging queue. The dashboard software then updates in real-time to reflect the new credit decision.
+
+However, I would like to emphasize that the specific details of how credit decisions are streamed to a live dashboard can vary depending on the credit institution, their technology stack, and their specific requirements.",,[],,13.095406375010498,51,356,407,Q10,How are credit decisions streamed to the live dashboard?,Kafka carries scoring service decision events through the credit_decisions topic. Streamlit consumes these events in its Live tab for near-real-time monitoring.,0.5590073466300964,0.0,0.0,,0.0,595,,,,
+RAG,"According to the provided knowledge, credit decisions are streamed to the Live tab of the Streamlit dashboard from Apache Kafka. Specifically, the credit_decisions topic carries decision events from the scoring service to downstream consumers, which are then consumed by the Live tab for near-real-time decision monitoring.
+
+[D13] states that the Live tab consumes Kafka events, and [D12] mentions that the credit_decisions topic carries decision events from the scoring service. This indicates that the credit decisions are streamed to the Live tab through Apache Kafka.
+
+There is no direct information on how the credit decisions are processed or transformed before being consumed by the Live tab. However, it can be inferred that the credit decisions are in a format that can be consumed by the Live tab, likely in JSON or similar format, given the context of event streaming and API endpoints.","[D12] Apache Kafka provides event streaming for the credit decisioning platform. The credit_decisions topic carries decision events from the scoring service to downstream consumers.
+
+[D13] Streamlit provides an interactive dashboard with Overview, Decision Engine, Fairness and Live tabs. The Live tab consumes Kafka events for near-real-time decision monitoring.
+
+[D11] FastAPI exposes the credit risk prediction service through an API endpoint. It receives applicant features, invokes preprocessing and model prediction, and returns risk scores and decision information.
+
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.","[""D12"", ""D13"", ""D11"", ""D16""]",0.010695458971895278,6.883525750017725,217,167,384,Q10,How are credit decisions streamed to the live dashboard?,Kafka carries scoring service decision events through the credit_decisions topic. Streamlit consumes these events in its Live tab for near-real-time monitoring.,0.8275620341300964,0.8,1.0,0.9,0.0,542,0.75,1.0,0.8571428571428571,1.0
+GraphRAG,"According to the provided knowledge, credit decisions are streamed to the Live tab of the Streamlit dashboard from Apache Kafka. This is stated in [D13], which mentions that the Live tab consumes Kafka events for near-real-time decision monitoring.
+
+There is no additional information provided about the specifics of how the events are processed or transformed before being consumed by the Live tab.","[D12] Apache Kafka provides event streaming for the credit decisioning platform. The credit_decisions topic carries decision events from the scoring service to downstream consumers.
+
+[D14] PostgreSQL can provide historical storage for credit decision events. A Kafka persistence consumer is required when Kafka events must be written to the database for historical analytics.
+
+[D13] Streamlit provides an interactive dashboard with Overview, Decision Engine, Fairness and Live tabs. The Live tab consumes Kafka events for near-real-time decision monitoring.
+
+[D10] The feature store aligns incoming applicant features with the saved model schema. Missing values may be filled using explicit defaults and saved feature means. Training and inference transformations must remain consistent.","[""D12"", ""D14"", ""D13"", ""D10""]",0.010945499991066754,3.2925795830087736,218,73,291,Q10,How are credit decisions streamed to the live dashboard?,Kafka carries scoring service decision events through the credit_decisions topic. Streamlit consumes these events in its Live tab for near-real-time monitoring.,0.8481001257896423,0.8,1.0,0.8,0.0,449,0.5,0.6666666666666666,0.5714285714285715,1.0
+RAG,"To store Kafka events for historical analysis, PostgreSQL can be used as a persistence consumer. This allows for the storage of historical credit decision events in the database for future analytics.
+
+According to [D14], PostgreSQL can provide historical storage for credit decision events, making it a suitable choice for storing Kafka events for historical analysis.
+
+This approach enables the organization to maintain a record of past credit decisions, which can be useful for auditing, compliance, and future decision-making.
+
+Note: There is no specific mention of a separate persistence consumer in the provided documents, but [D14] does mention PostgreSQL as a solution for historical storage, implying that it can be used as a persistence consumer.","[D14] PostgreSQL can provide historical storage for credit decision events. A Kafka persistence consumer is required when Kafka events must be written to the database for historical analytics.
+
+[D12] Apache Kafka provides event streaming for the credit decisioning platform. The credit_decisions topic carries decision events from the scoring service to downstream consumers.
+
+[D13] Streamlit provides an interactive dashboard with Overview, Decision Engine, Fairness and Live tabs. The Live tab consumes Kafka events for near-real-time decision monitoring.
+
+[D18] The project's custom graph-enhanced RAG approach connects document passages to shared concepts using a NetworkX graph. Retrieval combines semantic similarity with graph-based expansion to identify related evidence.","[""D14"", ""D12"", ""D13"", ""D18""]",0.012451333983335644,5.9102140829782,219,135,354,Q11,How can Kafka events be stored for historical analysis?,A Kafka persistence consumer can write decision events to PostgreSQL for historical analytics.,0.8210501670837402,0.8,0.9,0.8,0.0,500,0.5,1.0,0.6666666666666666,1.0
+GraphRAG,"To store Kafka events for historical analysis, PostgreSQL can be used as a persistence consumer. This allows Kafka events to be written to the database for historical analytics.
+
+According to [D14], PostgreSQL can provide historical storage for credit decision events, making it suitable for storing Kafka events for historical analysis.
+
+This approach enables the credit decisioning platform to maintain a record of past decision events, which can be useful for auditing, compliance, and analytics purposes.
+
+Note: There is no specific information provided in the given documents about the technical details of how to store Kafka events in PostgreSQL. However, it is clear that PostgreSQL can be used as a persistence consumer to store Kafka events for historical analysis.","[D14] PostgreSQL can provide historical storage for credit decision events. A Kafka persistence consumer is required when Kafka events must be written to the database for historical analytics.
+
+[D12] Apache Kafka provides event streaming for the credit decisioning platform. The credit_decisions topic carries decision events from the scoring service to downstream consumers.
+
+[D13] Streamlit provides an interactive dashboard with Overview, Decision Engine, Fairness and Live tabs. The Live tab consumes Kafka events for near-real-time decision monitoring.
+
+[D10] The feature store aligns incoming applicant features with the saved model schema. Missing values may be filled using explicit defaults and saved feature means. Training and inference transformations must remain consistent.","[""D14"", ""D12"", ""D13"", ""D10""]",0.008905333001166582,5.498661041026935,218,136,354,Q11,How can Kafka events be stored for historical analysis?,A Kafka persistence consumer can write decision events to PostgreSQL for historical analytics.,0.8423469662666321,0.8,1.0,0.8,0.0,498,0.5,1.0,0.6666666666666666,1.0
+LLM,"There are several ways to store Kafka events for historical analysis. Here are a few common approaches:
+
+1. **Kafka Connect**: Kafka Connect is a tool that allows you to connect Kafka to external data stores such as Apache Hadoop, Apache Cassandra, Apache Elasticsearch, and Apache S3. You can use Kafka Connect to store Kafka events in a data store that supports querying and analysis, such as Apache Cassandra or Apache Elasticsearch.
+2. **Kafka Topics**: You can store Kafka events in Kafka topics, which are essentially log files. However, this approach has some limitations, such as:
+	* Kafka topics are designed for real-time data processing, not for long-term storage.
+	* Kafka topics can become very large and unwieldy if not properly managed.
+	* Kafka topics may not be optimized for querying and analysis.
+3. **Kafka Streams**: Kafka Streams is a Java library that allows you to process Kafka data in real-time. However, you can also use Kafka Streams to store Kafka events in a data store, such as Apache Cassandra or Apache Elasticsearch.
+4. **Kafka Mirror Maker**: Kafka Mirror Maker is a tool that allows you to replicate Kafka topics to another Kafka cluster or to a external data store. This can be used to store Kafka events in a data store that supports querying and analysis.
+5. **Apache Kafka with external storage solutions**: There are several external storage solutions that can be used to store Kafka events, such as:
+	* Apache Cassandra: A NoSQL database that can be used to store Kafka events.
+	* Apache Elasticsearch: A search engine that can be used to store and query Kafka events.
+	* Apache S3: An object store that can be used to store Kafka events.
+	* Google Cloud Storage: A cloud-based object store that can be used to store Kafka events.
+	* Azure Blob Storage: A cloud-based object store that can be used to store Kafka events.
+
+In general, the choice of storage solution will depend on the",,[],,15.39760808297433,51,400,451,Q11,How can Kafka events be stored for historical analysis?,A Kafka persistence consumer can write decision events to PostgreSQL for historical analytics.,0.7034807205200195,0.8,1.0,,0.0,630,,,,
+GraphRAG,"Missing credit histories can affect access to financial services, as credit risk systems may struggle to assess an individual's creditworthiness without sufficient credit history data (D15). This can lead to unequal treatment of applicants from different demographic groups, potentially resulting in disparate impact and unfair lending outcomes (D7, D16).
+
+Research suggests that thin credit files, which are characterized by limited or no credit history, do not automatically indicate high credit risk (D15). However, the lack of credit history can make it challenging for credit risk systems to accurately assess an individual's creditworthiness, potentially exacerbating existing inequalities in access to financial services.
+
+Fairness monitoring can help identify potential issues with lending outcomes across demographic groups, including those with missing credit histories (D7, D16). Disparate impact analysis can be used to examine whether there are differences in favorable outcome rates between groups with and without missing credit histories, which can inform strategies to improve fairness and reduce discrimination in credit risk modeling (D7).
+
+In terms of regulatory compliance, missing credit histories and their impact on financial inclusion and fairness require careful consideration of multiple factors, including predictive performance, explainability, and human oversight (D16). While model performance and fairness metrics alone may not establish regulatory compliance, a comprehensive approach that incorporates multiple factors can help ensure that credit risk systems are fair, transparent, and compliant with regulatory requirements.
+
+In summary, missing credit histories can affect access to financial services and fairness in lending outcomes, particularly if credit risk systems are not designed to handle limited or no credit history data. Fairness monitoring and disparate impact analysis can help identify potential issues, and a comprehensive approach that incorporates multiple factors can help ensure regulatory compliance.
+
+References:
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups.
+[D9] Missing values require consistent treatment during training and inference.
+[D15] Financial inclusion concerns access to financial services.
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight.","[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.
+
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.","[""D15"", ""D9"", ""D16"", ""D7""]",0.012932499987073243,18.3854495830019,231,400,631,Q12,How are missing credit histories related to financial inclusion and fairness?,"Incomplete credit histories may affect access to financial services. Thin credit files should not automatically indicate high risk, and demographic outcome differences should be monitored.",0.7392328977584839,0.9,1.0,0.8,0.0,790,0.75,1.0,0.8571428571428571,1.0
+LLM,"Missing credit histories can have a significant impact on financial inclusion and fairness, particularly for vulnerable populations such as low-income individuals, minorities, and the unbanked. Here are some ways in which missing credit histories can affect financial inclusion and fairness:
+
+1. **Limited access to credit**: Without a credit history, individuals may struggle to obtain credit from traditional lenders, which can limit their access to credit and financial resources. This can perpetuate cycles of poverty and make it harder for individuals to build credit and achieve financial stability.
+2. **Discrimination and bias**: Missing credit histories can be a result of discriminatory practices, such as racial or socioeconomic bias, which can lead to unfair treatment and limited access to credit. This can perpetuate existing inequalities and make it harder for marginalized groups to access financial services.
+3. **Inability to build credit**: Without a credit history, individuals may struggle to build credit, which can make it harder to obtain loans, credit cards, and other forms of credit in the future. This can create a cycle of financial exclusion and limit opportunities for economic mobility.
+4. **Limited access to financial services**: Missing credit histories can also limit access to other financial services, such as loans, savings accounts, and investment products. This can perpetuate financial exclusion and limit opportunities for economic growth and development.
+5. **Increased reliance on informal financial services**: In the absence of formal credit channels, individuals may turn to informal financial services, such as payday lenders or money lenders, which can be more expensive and less regulated. This can perpetuate financial exclusion and limit access to affordable financial services.
+
+To address these issues, policymakers and financial institutions can take steps to promote financial inclusion and fairness, such as:
+
+1. **Alternative credit scoring models**: Developing alternative credit scoring models that take into account non-traditional credit data, such as rent payments or utility bills, can help to include more individuals in the formal credit market.
+2. **Financial literacy programs**: Providing financial literacy programs and education",,[],,15.124599375005346,53,400,453,Q12,How are missing credit histories related to financial inclusion and fairness?,"Incomplete credit histories may affect access to financial services. Thin credit files should not automatically indicate high risk, and demographic outcome differences should be monitored.",0.6426631808280945,0.8,1.0,,0.0,649,,,,
+RAG,"Missing credit histories can affect access to financial services and fairness in lending outcomes. According to [D15], financial inclusion concerns access to financial services, and credit risk systems should examine whether missing credit histories or incomplete applicant information impact access.
+
+Regarding fairness, [D7] states that disparate impact comparisons should be used to examine differences in lending outcomes across demographic groups. A missing credit history may be a characteristic that affects different groups differently, potentially leading to disparate impact. However, it is uncertain whether a missing credit history alone would result in disparate impact, as it depends on the specific context and how it is treated in the model.
+
+It is also worth noting that [D16] emphasizes that model performance and fairness metrics alone do not establish regulatory compliance. This suggests that a more comprehensive approach, including responsible credit risk modeling, is necessary to ensure fairness and compliance.
+
+In terms of how missing credit histories are related to fairness, it is unclear without further information. However, it is clear that missing credit histories can affect access to financial services and that fairness monitoring should be used to examine the impact of missing credit histories on lending outcomes.","[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.
+
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.","[""D15"", ""D9"", ""D7"", ""D16""]",0.024985082971397787,9.89832145901164,231,224,455,Q12,How are missing credit histories related to financial inclusion and fairness?,"Incomplete credit histories may affect access to financial services. Thin credit files should not automatically indicate high risk, and demographic outcome differences should be monitored.",0.6463217735290527,0.8,0.9,0.7,0.0,616,0.75,1.0,0.8571428571428571,1.0
+LLM,I don't have information about the GraphRAG or traditional RAG in this project. Can you provide more context or information about the project? I'll do my best to help.,,[],,1.72519074997399,55,38,93,Q13,How does GraphRAG differ from traditional RAG in this project?,Traditional RAG retrieves semantically relevant passages. The custom GraphRAG system combines semantic similarity with graph expansion through shared concepts.,0.614309549331665,0.0,0.0,,0.0,278,,,,
+RAG,"According to the provided project knowledge, GraphRAG differs from traditional RAG in this project as it uses a custom graph-enhanced approach to connect document passages to shared concepts using a NetworkX graph (as mentioned in [D18]). This indicates that the project has modified the traditional RAG approach to incorporate graph-based expansion, which is a key difference.","[D19] The capstone presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These reported results have not been independently reproduced in the RAG evaluation module.
+
+[D18] The project's custom graph-enhanced RAG approach connects document passages to shared concepts using a NetworkX graph. Retrieval combines semantic similarity with graph-based expansion to identify related evidence.
+
+[D13] Streamlit provides an interactive dashboard with Overview, Decision Engine, Fairness and Live tabs. The Live tab consumes Kafka events for near-real-time decision monitoring.
+
+[D11] FastAPI exposes the credit risk prediction service through an API endpoint. It receives applicant features, invokes preprocessing and model prediction, and returns risk scores and decision information.","[""D19"", ""D18"", ""D13"", ""D11""]",0.011964291974436492,3.7156518750125542,240,72,312,Q13,How does GraphRAG differ from traditional RAG in this project?,Traditional RAG retrieves semantically relevant passages. The custom GraphRAG system combines semantic similarity with graph expansion through shared concepts.,0.7669785618782043,0.8,0.9,0.8,0.0,469,0.25,0.5,0.3333333333333333,1.0
+GraphRAG,"According to the provided project knowledge, GraphRAG differs from traditional RAG in this project as it uses a custom graph-enhanced approach to connect document passages to shared concepts using a NetworkX graph (D18). This graph-based approach allows for the identification of related evidence by combining semantic similarity with graph-based expansion.
+
+There is no direct comparison to traditional RAG in the provided documents, but it can be inferred that the use of a graph-based approach is the key difference between GraphRAG and traditional RAG in this project.","[D19] The capstone presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These reported results have not been independently reproduced in the RAG evaluation module.
+
+[D17] Retrieval Augmented Generation retrieves relevant text passages from a knowledge base and provides them to a language model as context. Retrieved evidence can improve grounding but does not guarantee factual correctness.
+
+[D18] The project's custom graph-enhanced RAG approach connects document passages to shared concepts using a NetworkX graph. Retrieval combines semantic similarity with graph-based expansion to identify related evidence.
+
+[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.","[""D19"", ""D17"", ""D18"", ""D2""]",0.01173391699558124,4.915454166999552,246,107,353,Q13,How does GraphRAG differ from traditional RAG in this project?,Traditional RAG retrieves semantically relevant passages. The custom GraphRAG system combines semantic similarity with graph expansion through shared concepts.,0.8459886908531189,0.8,0.9,0.8,0.0,510,0.5,1.0,0.6666666666666666,0.0
+RAG,"According to the provided context, the reported results from the capstone presentation are:
+
+* KS statistic: 0.5222
+* Approximate macro F1 score: 0.70","[D19] The capstone presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These reported results have not been independently reproduced in the RAG evaluation module.
+
+[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+[D5] Threshold optimization compares approval rates, estimated risk, fairness and simulated profitability across candidate lending thresholds. The project presentation identifies 0.50 as a candidate operating threshold.
+
+[D9] The credit risk project uses financial information such as income, utilization, delinquency, employment duration and credit inquiries. Missing values require consistent treatment during training and inference.","[""D19"", ""D3"", ""D5"", ""D9""]",0.007969625003170222,2.218434165988583,252,39,291,Q14,What KS statistic and macro F1 score were reported in the capstone?,The presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These have not been independently reproduced in this module.,0.6956405639648438,1.0,1.0,1.0,0.0,453,0.25,1.0,0.4,0.0
+GraphRAG,"The reported KS statistic and macro F1 score in the capstone presentation are 0.5222 and 0.70, respectively.","[D19] The capstone presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These reported results have not been independently reproduced in the RAG evaluation module.
+
+[D3] The project groups P1 and P2 as lower risk and P3 and P4 as higher risk. Under this mapping, the risk score equals 100 multiplied by the sum of predicted probabilities for P3 and P4.
+
+[D6] The project describes a simulated profit model with a gain of 2000 Indian rupees for a good loan and a loss of 10000 Indian rupees for a default. These assumptions do not represent observed realized bank profits.
+
+[D2] XGBoost is a gradient boosting algorithm used for structured credit risk classification. The project uses four target classes named P1, P2, P3 and P4.","[""D19"", ""D3"", ""D6"", ""D2""]",0.011753124999813735,1.9623667920241132,266,29,295,Q14,What KS statistic and macro F1 score were reported in the capstone?,The presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These have not been independently reproduced in this module.,0.7864202857017517,1.0,1.0,1.0,0.0,456,0.25,1.0,0.4,0.0
+LLM,"I don't have access to specific information about a capstone project, including the KS statistic and macro F1 score reported. Can you provide more context or details about the capstone project you are referring to? I'll do my best to help.",,[],,2.2979961250093766,56,51,107,Q14,What KS statistic and macro F1 score were reported in the capstone?,The presentation reports a KS statistic of 0.5222 and an approximate macro F1 score of 0.70. These have not been independently reproduced in this module.,0.624463677406311,0.0,0.0,,0.0,302,,,,
+GraphRAG,"Explainability, fairness, and privacy are essential components of responsible credit decisioning. Explainability helps to understand the model's decisions, identifying biases and errors. This is crucial for identifying and addressing discriminatory practices (D7). A transparent model can also facilitate human oversight, ensuring that decisions are fair and just.
+
+Fairness monitoring, as mentioned in D7, examines differences in lending outcomes across demographic groups. This helps to detect disparate impact, where certain groups may be disproportionately affected by the model's decisions. By identifying and addressing these disparities, credit risk systems can promote fairness and equity.
+
+Privacy is also critical in responsible credit decisioning. The use of non-identifying information and project documentation, as recommended in D20, helps to protect individual applicant records and private financial information. This ensures that sensitive data is not transmitted to external language models without proper authorization and safeguards.
+
+In summary, explainability, fairness, and privacy are interconnected components of responsible credit decisioning. By prioritizing these aspects, credit risk systems can promote fair, transparent, and compliant decision-making.
+
+Supporting document IDs:
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups.
+[D15] Financial inclusion concerns access to financial services.
+[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight.
+[D20] The generative AI extension should use project documentation and non-identifying information.","[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.
+
+[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.
+
+[D20] The generative AI extension should use project documentation and non-identifying information. Individual applicant records and private financial information should not be transmitted to an external language model without appropriate authorization and safeguards.","[""D16"", ""D15"", ""D7"", ""D20""]",0.015312708972487599,12.219703791022766,238,286,524,Q15,"How can explainability, fairness and privacy support responsible credit decisioning?","Responsible credit decisioning combines explainability, demographic fairness monitoring, privacy safeguards and human oversight. Individual applicant information should not be sent to external LLMs without authorization and safeguards.",0.7207509279251099,0.9,1.0,0.8,0.0,688,0.75,0.75,0.75,1.0
+LLM,"Explainability, fairness, and privacy are essential components that can support responsible credit decisioning. Here's how:
+
+**Explainability:**
+
+1. **Transparency**: Explainable models provide insights into the decision-making process, enabling lenders to understand how creditworthiness is assessed. This transparency helps build trust with customers and reduces the risk of disputes.
+2. **Model interpretability**: By analyzing the model's output, lenders can identify potential biases or errors, which can be addressed to improve the accuracy and fairness of credit decisions.
+3. **Customer understanding**: Explainable models can help customers understand why their credit applications were approved or denied, which can lead to better customer relationships and reduced churn.
+
+**Fairness:**
+
+1. **Reducing bias**: Fairness techniques, such as debiasing and fairness metrics, can help identify and mitigate biases in credit scoring models, ensuring that decisions are not discriminatory towards specific groups.
+2. **Equal opportunity**: Fair credit decisioning promotes equal opportunities for all customers, regardless of their demographic characteristics, income, or other factors.
+3. **Compliance**: Fairness is essential for compliance with regulations, such as the Equal Credit Opportunity Act (ECOA) in the United States, which prohibits lenders from discriminating against applicants based on certain characteristics.
+
+**Privacy:**
+
+1. **Data protection**: Protecting sensitive customer data is crucial to prevent identity theft, credit card skimming, and other forms of financial exploitation.
+2. **Data minimization**: Using only necessary data for credit decisioning reduces the risk of data breaches and unauthorized access.
+3. **Anonymization**: Anonymizing data can help prevent re-identification of individuals, ensuring that customer data is not misused.
+
+By incorporating explainability, fairness, and privacy into credit decisioning, lenders can:
+
+1. Build trust with customers
+2. Reduce the risk of disputes and regulatory non-compliance
+3. Improve the accuracy and fairness of credit decisions
+4. Protect sensitive customer",,[],,16.495504833001178,55,400,455,Q15,"How can explainability, fairness and privacy support responsible credit decisioning?","Responsible credit decisioning combines explainability, demographic fairness monitoring, privacy safeguards and human oversight. Individual applicant information should not be sent to external LLMs without authorization and safeguards.",0.6308609843254089,0.9,1.0,,0.0,653,,,,
+RAG,"Explainability, fairness, and privacy can support responsible credit decisioning by providing insights into the decision-making process, identifying potential biases, and ensuring that the model is transparent and accountable.
+
+Explainability (D16) can be achieved through techniques such as feature attribution, model interpretability, and model-agnostic explanations. This helps to understand how the model is making predictions and identify potential areas for improvement.
+
+Fairness monitoring (D7) can be used to detect disparities in lending outcomes across demographic groups. Disparate impact analysis can be performed to compare favorable outcome rates between groups, and a ratio close to one does not establish the absence of discrimination (D7). This helps to identify potential biases in the model and ensure that it is fair and unbiased.
+
+Privacy (not explicitly mentioned in the provided documents, but a general consideration in responsible credit decisioning) can be ensured through the use of anonymization techniques, data encryption, and secure data storage.
+
+By incorporating explainability, fairness, and privacy into the credit decisioning process, responsible credit risk modeling can be achieved, which is essential for regulatory compliance (D16).
+
+Note: The provided documents do not explicitly mention the importance of privacy in responsible credit decisioning. However, it is a general consideration in responsible credit decisioning and can be inferred as an important aspect of responsible credit decisioning.","[D16] Responsible credit risk modeling combines predictive performance, explainability, fairness monitoring, privacy and human oversight. Model performance and fairness metrics alone do not establish regulatory compliance.
+
+[D15] Financial inclusion concerns access to financial services. Credit risk systems should examine whether missing credit histories or incomplete applicant information affect access. Thin credit files do not automatically indicate high credit risk.
+
+[D7] Fairness monitoring examines differences in lending outcomes across demographic groups. Disparate impact compares favorable outcome rates between groups. A ratio close to one does not establish the absence of discrimination.
+
+[D1] Credit risk represents the possibility that a borrower fails to meet repayment obligations. The project uses supervised machine learning to estimate applicant risk.","[""D16"", ""D15"", ""D7"", ""D1""]",0.01071962498826906,11.269779708003625,225,270,495,Q15,"How can explainability, fairness and privacy support responsible credit decisioning?","Responsible credit decisioning combines explainability, demographic fairness monitoring, privacy safeguards and human oversight. Individual applicant information should not be sent to external LLMs without authorization and safeguards.",0.7061607837677002,0.8,0.9,0.6,0.0,661,0.5,0.5,0.5,0.0

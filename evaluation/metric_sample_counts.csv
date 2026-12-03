@@ -1,0 +1,4 @@
+Method,Semantic_Similarity,Correctness,Answer_Relevancy,Faithfulness,Hallucination,Retrieval_Precision,Retrieval_Recall,Retrieval_F1,Citation_Validity,Retrieval_Latency,Latency,Input_Tokens,Output_Tokens,Total_Tokens,Judge_Tokens
+GraphRAG,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15
+LLM,15,15,15,0,15,0,0,0,0,0,15,15,15,15,15
+RAG,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15
