@@ -10,7 +10,11 @@ import seaborn as sns
 
 from pathlib import Path
 from sentence_transformers import SentenceTransformer
+import ollama
 
+MODEL = "llama3.2:3b"
+JUDGE_MODEL = "llama3.2:3b"
+TOP_K = 4
 
 BASE = Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()
 OUTPUT = BASE / "evaluation"
