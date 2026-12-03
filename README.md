@@ -242,6 +242,106 @@ curl -X POST http://localhost:8000/predict \
 
 The API response includes `risk_score`, `decision`, `summary`, `probs` and, in versions with explanations enabled, `top_factors`. Actual values depend on the saved model and rule configuration. Demographic fields should be retained for auditing rather than used as unvalidated lending decision criteria.
 
+## RAG and GraphRAG for Explainable Credit Risk Decisioning
+
+To extend the AI-Powered Credit Risk Decisioning Platform, we implemented and evaluated Retrieval-Augmented Generation (RAG) and Graph Retrieval-Augmented Generation (GraphRAG) to improve the accuracy, relevance, and contextual grounding of AI-generated credit risk explanations.
+
+The framework compares three approaches:
+
+- Standalone Large Language Model (LLM)
+- Traditional Retrieval-Augmented Generation (RAG)
+- Graph Retrieval-Augmented Generation (GraphRAG)
+
+All three approaches use Llama 3.2 3B through Ollama, enabling local inference without external API keys or paid API services.
+
+### Knowledge Base
+
+A domain-specific knowledge base was developed using 20 structured text passages covering:
+
+- Credit risk assessment and XGBoost classification
+- Risk scoring and threshold optimization
+- SHAP and model explainability
+- Fairness and disparate impact
+- Feature engineering and missing value imputation
+- Profitability and financial inclusion
+- FastAPI, Apache Kafka, and Streamlit
+- Responsible AI and data privacy
+
+The knowledge base was constructed from project-specific concepts rather than external regulatory documents. Each passage contains a unique document identifier, topic, textual content, and associated concepts.
+
+### Traditional RAG
+
+Traditional RAG retrieves relevant information from the knowledge base before generating a response.
+
+The implementation uses:
+
+- Sentence Transformers: `all-MiniLM-L6-v2`
+- Embedding dimensions: 384
+- Vector storage: NumPy-based in-memory embeddings
+- Similarity metric: Cosine similarity
+- Chunking strategy: Manually structured, topic-based passages
+- Retrieval strategy: Top-K retrieval (K = 4)
+- Generation model: Llama 3.2 3B
+
+The retrieved passages are incorporated into the LLM prompt alongside the user question and grounding instructions. The model generates context-aware responses with supporting document citations.
+
+### GraphRAG
+
+GraphRAG extends traditional vector retrieval by incorporating relationships between credit risk concepts through a knowledge graph.
+
+The knowledge graph was constructed using NetworkX with a manually designed schema and deterministic graph construction.
+
+| Graph Component | Count |
+|---|---:|
+| Knowledge Documents | 20 |
+| Concept Nodes | 30 |
+| Total Nodes | 50 |
+| Edges | 70 |
+| Node Types | 2 |
+| Relationship Types | 1 |
+
+The graph contains document nodes and concept nodes connected through document-concept associations.
+
+GraphRAG initially identifies the three most semantically relevant documents and performs graph traversal through their associated concepts to discover additional relevant information.
+
+The final retrieval score combines semantic similarity and graph relevance:
+
+Final Score = (0.7 × Semantic Similarity) + (0.3 × Graph Relevance)
+
+The four highest-ranked documents are subsequently provided to the LLM for response generation.
+
+This hybrid retrieval approach enables the system to identify relationships that may not be captured through vector similarity alone.
+
+![Credit Risk Knowledge Graph](evaluation/knowledge_graph.png)
+
+### System Architecture
+
+```mermaid
+flowchart TD
+    A[User Question] --> B[Custom Python Orchestrator]
+
+    C[Credit Risk Knowledge Base] --> D[MiniLM Embeddings]
+    C --> E[NetworkX Knowledge Graph]
+
+    B --> F[Standalone LLM]
+    B --> G[Traditional RAG]
+    B --> H[GraphRAG]
+
+    D --> G
+    D --> H
+    E --> H
+
+    F --> I[Llama 3.2 - Ollama]
+    G --> I
+    H --> I
+
+    I --> J[Generated Explanation]
+    J --> K[Evaluation Framework]
+
+    K --> L[Answer Quality]
+    K --> M[Retrieval Performance]
+    K --> N[Computational Efficiency]
+
 ## 15. Limitations and Future Work
 
 - Reconcile feature counts, preprocessing and categorical encoders across training and inference.
