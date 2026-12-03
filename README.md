@@ -312,7 +312,6 @@ The four highest-ranked documents are subsequently provided to the LLM for respo
 
 This hybrid retrieval approach enables the system to identify relationships that may not be captured through vector similarity alone.
 
-
 ### System Architecture
 
 ```mermaid
@@ -340,6 +339,7 @@ flowchart TD
     K --> L[Answer Quality]
     K --> M[Retrieval Performance]
     K --> N[Computational Efficiency]
+```
 
 ## 15. Limitations and Future Work
 
